@@ -27,7 +27,7 @@ npm run preview
 
 - `src/data/pages.json`: prepared, semantic public page content; edit this for normal future content changes.
 - `src/data/source.json`: retained public source evidence used by migration tests, not a client-side WordPress dependency.
-- `src/data/site.ts`: verified public contact details and integration boundary (`formEndpoint: null`, `formMode: "preview"`).
+- `src/data/site.ts`: verified public contact details and the owner-supplied Red Apple OnBooking endpoint (`formMode: "live"`).
 - `src/components/`, `src/layouts/`, `src/styles/`, `src/scripts/`: shared static layout and lightweight accessible behavior.
 - `public/assets/`: required local image exports, SVG illustrations, and responsive variants. No private pictures or child/family records were accessed.
 - `public/wp-content/uploads/`: two unchanged public PDFs at compatible original URLs.
@@ -38,11 +38,13 @@ There are 21 retained content routes, including two original September 2024 arti
 
 The hero retains the original three photos and sequence, 5-second autoplay, 500ms fade, and 10-second scale 1 → 1.1 → 1 movement. It pauses on hover/focus, includes a pause/play control, and respects reduced motion. It uses no slider library.
 
-## Local form behavior
+## Contact form integration
 
-The Name, Email, Subject, and Message fields are required. JavaScript validates them, prevents duplicate clicks, shows a pending state, and then says **“Local preview only. No message has been sent.”** An offline preview shows an error and preserves inputs. There is no request to a WordPress handler or third-party forms endpoint, and messages are not logged or persisted. The submit control stays disabled when JavaScript is unavailable; `method="dialog"` also prevents an accidental GET submission outside a dialog.
+The Name, Email, Subject, and Message fields are required. Both the homepage and Contact page submit JSON directly to the owner-supplied route `https://api.onbooking.ca/v1/submissions/9a30e56c-12ae-4c5c-b888-d8f99dedd39b`. The endpoint and four-field payload were verified against the active Red Apple Daycare / Contact Form integration screen. API OPTIONS allows Content-Type and Idempotency-Key from localhost.
 
-A future launch requires an approved Red Apple-specific endpoint, recipient, payload/validation/error contract, and permitted origins. Do not copy another client's form configuration. The old public form used Elementor/WordPress, reCAPTCHA v3, and a honeypot. Newsletter submission is explicitly unavailable in review mode.
+The form validates input, disables duplicate clicks while pending, reuses an idempotency key for unchanged retries, preserves entries on errors, respects the server’s Retry-After hint, and clears inputs only after an accepted response. Success says **“Thank you. Your enquiry has been submitted.”** It does not claim email delivery, admission, or a confirmed booking. It sends no cookies or credentials and does not persist messages or place them in URLs. Without JavaScript the submit button remains disabled and `method="dialog"` prevents a fallback GET; the public phone/email alternatives remain available.
+
+Submissions are now live when a visitor presses Send, including on localhost. Automated and browser tests used local mock responses; no real enquiry or notification email was sent by the agent. Delivery was not tested. Recipient routing stays in OnBooking and was inspected read-only without changes. See `docs/onbooking-integration.md`. Newsletter submission remains unavailable; the contact endpoint was not reused for newsletter or registration.
 
 ## Registration and tours
 
@@ -54,7 +56,7 @@ Program “Book a Tour” buttons in the source pointed to `#`. They now say **C
 
 Review builds are `noindex,nofollow`, robots-disallowed, and contain no production analytics. There is no hosting configuration, workflow, GitHub Actions usage, public preview, DNS change, or deployment. The supplied remote is `https://github.com/devaluxa/redappledaycare.git`; the local branch is `review`.
 
-`SITE_URL` defaults to the verified `.ca` domain. Future production behavior is explicitly gated by `PUBLIC_DEPLOY_TARGET=production`, enabling canonical URLs, sitemap advertising, and verified-facts-only ChildCare JSON-LD. Do not enable it until content discrepancies and forms are approved. No ratings, current licensing status, fees, or opening hours were invented for structured data.
+`SITE_URL` defaults to the verified `.ca` domain. Future production behavior is explicitly gated by `PUBLIC_DEPLOY_TARGET=production`, enabling canonical URLs, sitemap advertising, and verified-facts-only ChildCare JSON-LD. Resolve the documented content discrepancies before enabling production. No ratings, current licensing status, fees, or opening hours were invented for structured data.
 
 See `docs/content-discrepancies.md` before launch. The source still conflicts on operating hours, preschool ratios, holiday closures, and schedule headings. The handbook filename says March 2025 while its text says March 2024. Some old external resource URLs return 404. Policies and dates have not been rewritten.
 

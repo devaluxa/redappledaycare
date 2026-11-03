@@ -1,3 +1,5 @@
+import {site} from '../data/site';
+import {contactPayload,sendContact,contactErrorMessage} from '../lib/contact';
 document.documentElement.classList.add('js');
 const menu=document.querySelector<HTMLButtonElement>('.menu-toggle');
 menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));document.querySelector('nav')?.classList.toggle('is-open',open);});
@@ -34,17 +36,30 @@ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
 dialog.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();showPhoto(current+1);}if(e.key==='ArrowLeft'){e.preventDefault();showPhoto(current-1);}});
 photo.addEventListener('touchstart',e=>{startX=e.changedTouches[0].screenX;},{passive:true});
 photo.addEventListener('touchend',e=>{const distance=e.changedTouches[0].screenX-startX;if(Math.abs(distance)>60)showPhoto(current+(distance<0?1:-1));},{passive:true});
-document.querySelectorAll<HTMLFormElement>('[data-preview-form]').forEach(form=>{
+document.querySelectorAll<HTMLFormElement>('[data-contact-form]').forEach(form=>{
   const status=form.querySelector<HTMLElement>('[data-form-status]')!,submit=form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+  const mounted=performance.now();
+  let signature:string|null=null,requestKey:string|null=null;
+  let requestPayload:ReturnType<typeof contactPayload>|null=null;
   submit.disabled=false;
   form.addEventListener('submit',async event=>{
     event.preventDefault();if(submit.disabled)return;
     const inputs=[...form.querySelectorAll<HTMLInputElement|HTMLTextAreaElement>('input,textarea')];
     inputs.forEach(i=>{i.setCustomValidity(i.value.trim()?'':'Please complete this field.');i.setAttribute('aria-invalid',String(!i.validity.valid));});
     if(!form.checkValidity()){status.textContent='Please complete the required fields and enter a valid email address.';inputs.find(i=>!i.validity.valid)?.focus();return;}
-    submit.disabled=true;form.setAttribute('aria-busy','true');status.textContent='Checking your local preview…';
-    try{await new Promise(resolve=>setTimeout(resolve,300));if(!navigator.onLine)throw new Error('offline');status.textContent='Local preview only. No message has been sent.';}
-    catch{status.textContent='The local preview could not complete. No message has been sent. Your entries are still here; please try again.';}
+    submit.disabled=true;form.setAttribute('aria-busy','true');status.textContent='Sending your enquiry…';
+    try{
+      const values={name:(form.elements.namedItem('name') as HTMLInputElement).value,email:(form.elements.namedItem('email') as HTMLInputElement).value,subject:(form.elements.namedItem('subject') as HTMLInputElement).value,message:(form.elements.namedItem('message') as HTMLTextAreaElement).value};
+      const payload=contactPayload(values,location.href,performance.now()-mounted);
+      const nextSignature=JSON.stringify({fields:payload.fields,pageUrl:payload.pageUrl});
+      // An unchanged retry must reuse both the key and the exact original body.
+      if(signature!==nextSignature||!requestKey||!requestPayload){signature=nextSignature;requestKey=crypto.randomUUID();requestPayload=payload;}
+      await sendContact(site.formEndpoint,requestPayload,requestKey);
+      form.reset();signature=null;requestKey=null;requestPayload=null;
+      inputs.forEach(input=>input.removeAttribute('aria-invalid'));
+      status.textContent='Thank you. Your enquiry has been submitted.';
+    }
+    catch(error){status.textContent=contactErrorMessage(error);}
     finally{submit.disabled=false;form.removeAttribute('aria-busy');}
   });
   form.addEventListener('input',event=>{const input=event.target as HTMLInputElement;input.setCustomValidity('');input.removeAttribute('aria-invalid');});

@@ -20,3 +20,4 @@ h1,h2{font-weight:600}.home h2,.page-about h1,.page-about h2{font-size:60px}.hom
 @media(max-width:479px){.home .section-ed3b451 .photo-composition{overflow:clip}.hero-controls{right:calc(50% - 70px)}}
 .dropdown-toggle>span{display:none}
 @media(max-width:479px){.home .section-74812d0 .photo-composition:before{left:50%;transform:translateX(-50%)}}
+.copyright a{white-space:nowrap}
