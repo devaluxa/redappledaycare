@@ -1,0 +1,78 @@
+[
+  {
+    "url": "https://web.timesavr.net/registration.php?cid=2974",
+    "text": "Register Now",
+    "routes": [
+      "/"
+    ],
+    "status": 403,
+    "finalUrl": "https://web.timesavr.net/registration.php?cid=2974",
+    "assessment": "Command-line 403; public browser landing and centre verified",
+    "browserVerified": {
+      "title": "Registration - Red Apple Daycare and Out of School Care ltd.",
+      "finalUrl": "https://web.kinderlogix.com/registration.php?cid=2974",
+      "dataEntered": false,
+      "submitted": false
+    }
+  },
+  {
+    "url": "https://www.alberta.ca/child-care-subsidy",
+    "text": "click here",
+    "routes": [
+      "/faqs/"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.alberta.ca/child-care-subsidy-program",
+    "assessment": "Redirected"
+  },
+  {
+    "url": "http://www.humanservices.alberta.ca/financial-support/15104.html",
+    "text": "http://www.humanservices.alberta.ca/financial-support/15104.html",
+    "routes": [
+      "/edmonton-child-care-subsidy/"
+    ],
+    "status": 404,
+    "finalUrl": "https://www.humanservices.alberta.ca/financial-support/15104.html",
+    "assessment": "Source destination needs owner review"
+  },
+  {
+    "url": "https://www.google.com/maps/search/?api=1&query=8944+182+St+NW+Edmonton",
+    "text": "Open directions in Google Maps",
+    "routes": [
+      "/contact/"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.google.com/maps/search/?api=1&query=8944+182+St+NW+Edmonton",
+    "assessment": "Responded"
+  },
+  {
+    "url": "https://www.alberta.ca/childrens-services.aspx/home/1169.cfm",
+    "text": "www.child.alberta.ca/home/1169.cfm.",
+    "routes": [
+      "/edmonton-child-care-subsidy/"
+    ],
+    "status": 404,
+    "finalUrl": "https://www.alberta.ca/childrens-services.aspx/home/1169.cfm",
+    "assessment": "Source destination needs owner review"
+  },
+  {
+    "url": "https://www.alberta.ca/childrens-services.aspx/home/1167.cfm",
+    "text": "www.child.alberta.ca/home/1168.cfm.",
+    "routes": [
+      "/edmonton-child-care-subsidy/"
+    ],
+    "status": 404,
+    "finalUrl": "https://www.alberta.ca/childrens-services.aspx/home/1167.cfm",
+    "assessment": "Source destination needs owner review"
+  },
+  {
+    "url": "https://www.alberta.ca/income-support",
+    "text": "click here",
+    "routes": [
+      "/faqs/"
+    ],
+    "status": 200,
+    "finalUrl": "https://www.alberta.ca/income-support",
+    "assessment": "Responded"
+  }
+]

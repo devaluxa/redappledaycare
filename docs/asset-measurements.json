@@ -1,0 +1,11 @@
+{
+  "publiclyObservedAssetUrls": 251,
+  "retainedAssets": 115,
+  "removedUnusedFiles": 255,
+  "retainedPhotos": 110,
+  "imageOriginalBytes": 24098491,
+  "imageLocalBytes": 20638018,
+  "renderedBytes480": 3520392,
+  "fullSizeDifferenceBytes": 3460473,
+  "notes": "Actual byte counts. Responsive 480px figure counts one 480px variant (or original for smaller assets) per retained image; it is a comparable asset-set measurement, not a claimed page transfer total. All exported photos omit EXIF metadata."
+}

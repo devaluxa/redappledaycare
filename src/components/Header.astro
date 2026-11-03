@@ -1,0 +1,19 @@
+---
+import {navigation} from '../data/site';
+import assets from '../data/assets.json';
+const logo=assets.find(a=>a.source.endsWith('/logo-cm.png'))!;
+const current=Astro.url.pathname;
+---
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="/" aria-label="Red Apple Daycare home"><img src={logo.local} width={logo.width} height={logo.height} alt="Red Apple Day Care & Out-Of-School Care" fetchpriority="high" /></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button>
+    <nav aria-label="Main navigation" id="primary-navigation">
+      <ul>{navigation.map(item=><li class:list={[item.children&&'has-dropdown']}>
+        <div class="nav-item"><a href={item.href} aria-current={current===item.href?'page':undefined} target={item.label==='Register'?'_blank':undefined} rel={item.label==='Register'?'noopener noreferrer':undefined}>{item.label}</a>{item.children&&<button type="button" class="dropdown-toggle" aria-label={`Show ${item.label} pages`} aria-expanded="false" aria-controls={`submenu-${item.label.toLowerCase()}`}><span aria-hidden="true"></span></button>}</div>
+        {item.children&&<ul class="submenu" id={`submenu-${item.label.toLowerCase()}`}>{item.children.map(child=><li><a href={child.href} aria-current={current===child.href?'page':undefined}>{child.label}</a></li>)}</ul>}
+      </li>)}</ul>
+    </nav>
+  </div>
+</header>
+

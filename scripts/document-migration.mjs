@@ -1,0 +1,10 @@
+import fs from 'node:fs/promises';import {load} from 'cheerio';
+const pages=JSON.parse(await fs.readFile('src/data/pages.json'));const source=JSON.parse(await fs.readFile('src/data/source.json'));const captures=await fs.readdir('work/screenshots/source');
+const inventory=pages.map(p=>{const $=load(p.body);return {route:p.route,title:p.title,type:p.type,publicationDate:p.type==='post'?p.date:undefined,headings:$('h1,h2,h3').map((_,e)=>$(e).text().trim()).get(),images:$('img').length,galleryImages:$('[data-lightbox]').length,accordions:$('details').length,tables:$('table').length,sourceCanonical:source.find(x=>x.route===p.route)?.canonical||'',sourceDescription:p.description,status:'Migrated; static build and local links verified',sourceDesktopCapture:captures.includes((p.route==='/'?'home':p.slug)+'-desktop.png'),sourceMobileCapture:captures.includes((p.route==='/'?'home':p.slug)+'-mobile.png')};});
+await fs.writeFile('docs/route-inventory.json',JSON.stringify(inventory,null,2));
+// Keep discarded demo content only in ignored raw evidence, not in tracked source data.
+await fs.writeFile('work/source/full-audit-before-cleanup.json',JSON.stringify(source,null,2));
+const retained=new Set(pages.map(p=>p.route));const cleanSource=source.filter(p=>retained.has(p.route)).map(p=>p.route==='/gallery/'?{...p,content:'',images:[],links:[],notes:'Old template-gallery filler removed by owner instruction; local route uses the current programs gallery.'}:p);
+await fs.writeFile('src/data/source.json',JSON.stringify(cleanSource,null,2));
+const external=JSON.parse(await fs.readFile('docs/external-link-audit.json'));const registration=external.find(e=>e.url.includes('timesavr'));registration.browserVerified={title:'Registration - Red Apple Daycare and Out of School Care ltd.',finalUrl:'https://web.kinderlogix.com/registration.php?cid=2974',dataEntered:false,submitted:false};registration.assessment='Command-line 403; public browser landing and centre verified';await fs.writeFile('docs/external-link-audit.json',JSON.stringify(external,null,2));
+console.log('Documented',inventory.length,'routes;',captures.length,'source reference screenshots');

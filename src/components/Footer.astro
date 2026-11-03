@@ -1,0 +1,17 @@
+---
+import {site} from '../data/site';
+import assets from '../data/assets.json';
+const logo=assets.find(a=>a.source.endsWith('/logo-cm.png'))!;
+const alberta=assets.find(a=>a.source.endsWith('/alberta-logo-300x115-1.png'))!;
+const accreditation=assets.find(a=>a.source.endsWith('/accreditation-early-learning-care-services.png'))!;
+---
+<footer class="site-footer">
+  <div class="footer-top container"><a href="/" aria-label="Red Apple Daycare home"><img src={logo.local} width={logo.width} height={logo.height} loading="lazy" alt="Red Apple Day Care & Out-Of-School Care" /></a><h2>Enrol your child in a Session now!</h2><a class="button" href="/contact/">Contact Us</a></div>
+  <div class="footer-grid container">
+    <div><h3>CONTACT US</h3><p><a href={`tel:${site.telephone}`}>Phone: {site.phone}</a><br/><a href={`mailto:${site.email}`}>{site.email}</a></p><div class="social-links"><a href="https://www.facebook.com/profile.php?id=100065025758021&amp;mibextid=LQQJ4d" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/redappledaycareofficial/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
+    <div><h3>ADDRESS</h3><p>Suite 101-8944 182 St NW,<br/>Edmonton, AB T5T 2E3</p></div>
+    <div><h3>HOURS</h3><p>Monday to Friday<br/>6:45am – 5:45pm</p></div>
+    <div class="license-logos"><h3>LICENSED BY</h3><img src={accreditation.local} width={accreditation.width} height={accreditation.height} loading="lazy" alt="Accreditation of Early Learning and Care Services" /><img src={alberta.local} width={alberta.width} height={alberta.height} loading="lazy" alt="Government of Alberta" /></div>
+  </div>
+  <div class="copyright">© {new Date().getFullYear()} Red Apple Daycare | Created By <a href={site.attribution} target="_blank" rel="noopener noreferrer">Edmonton Website Design</a></div>
+</footer>

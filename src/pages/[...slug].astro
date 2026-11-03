@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import pages from '../data/pages.json';
+export function getStaticPaths(){return pages.map(page=>({params:{slug:page.route==='/'?undefined:page.route.slice(1,-1)},props:{page}}));}
+const {page}=Astro.props;
+const hasHeading=/<h[12][ >]/.test(page.body);
+let body=page.body;
+if(page.route!=='/'&&page.type!=='post'&&hasHeading)body=body.replace(/<h2([ >][\s\S]*?)<\/h2>/,'<h1$1</h1>');
+---
+<Layout title={page.title} description={page.description}>
+  {page.route!=='/'&&page.type!=='post'&&!hasHeading&&<div class="container page-heading"><h1>{page.title}</h1></div>}
+  {page.type==='post'&&<div class="container article-meta"><a href="/blog/">← All articles</a><time datetime={page.date}>{new Date(page.date).toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric'})}</time><h1>{page.title}</h1></div>}
+  <Fragment set:html={body}/>
+</Layout>

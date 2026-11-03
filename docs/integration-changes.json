@@ -1,0 +1,17 @@
+[
+  {
+    "route": "/infants-and-toddlers-program/",
+    "source": "Book a Tour → #",
+    "replacement": "/contact/#contact"
+  },
+  {
+    "route": "/pre-school-program/",
+    "source": "Book a Tour → #",
+    "replacement": "/contact/#contact"
+  },
+  {
+    "route": "/school-age-program/",
+    "source": "Book a Tour → #",
+    "replacement": "/contact/#contact"
+  }
+]

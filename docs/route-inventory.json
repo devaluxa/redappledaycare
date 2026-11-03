@@ -1,0 +1,401 @@
+[
+  {
+    "route": "/",
+    "title": "Red Apple Daycare",
+    "type": "page",
+    "headings": [
+      "We Prepare Your ChildFor Life",
+      "Our Vision",
+      "Our Philosophy",
+      "Enrol Your Child In A Session Now!",
+      "Active Learning",
+      "Child Care",
+      "Healthy Meals",
+      "Secure Environment",
+      "Smarty Programs",
+      "Infants Toddler Care",
+      "Pre-School Care",
+      "School Age Care",
+      "What Parents Say",
+      "Session Times",
+      "Guide To Preschool",
+      "Sign up for our newsletter",
+      "Feel Free To Contact!"
+    ],
+    "images": 19,
+    "galleryImages": 0,
+    "accordions": 5,
+    "tables": 1,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/about/",
+    "title": "About",
+    "type": "page",
+    "headings": [
+      "About Us",
+      "Nurturing Growth, Inspiring Futures",
+      "Qualified Educators",
+      "Vijayalakshmi Arunkumar",
+      "Kalaivani Ravikumar",
+      "Promoting High Quality Learning Of Young Children",
+      "Our Core Values",
+      "Learn And Play",
+      "Great Teachers",
+      "Family Environment",
+      "Excellent Programs",
+      "Photo Gallery!"
+    ],
+    "images": 17,
+    "galleryImages": 9,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/about/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/accreditaion-achievement/",
+    "title": "Accreditaion Achievement!",
+    "type": "post",
+    "publicationDate": "2024-09-13T23:17:58",
+    "headings": [],
+    "images": 1,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/accreditaion-achievement/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/blog/",
+    "title": "Blog",
+    "type": "page",
+    "headings": [
+      "Accreditaion Achievement!",
+      "Edmonton Child Care Subsidy"
+    ],
+    "images": 0,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/contact/",
+    "title": "Contact",
+    "type": "page",
+    "headings": [
+      "Phone No",
+      "Email Address",
+      "Monday to Friday",
+      "Feel Free To Contact!",
+      "How To Find Us"
+    ],
+    "images": 1,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/contact/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/edmonton-child-care-subsidy/",
+    "title": "Edmonton Child Care Subsidy",
+    "type": "post",
+    "publicationDate": "2024-09-14T00:09:15",
+    "headings": [
+      "Child Care Subsidy",
+      "Licensed child care or approved family day homes",
+      "Extended Hours Child Care Subsidy",
+      "Stay-at-Home Parent Subsidy",
+      "Kin Child Care Subsidy"
+    ],
+    "images": 0,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/edmonton-child-care-subsidy/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/family-support/",
+    "title": "Family Support",
+    "type": "page",
+    "headings": [
+      "Family Support"
+    ],
+    "images": 1,
+    "galleryImages": 0,
+    "accordions": 23,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/family-support/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/faqs/",
+    "title": "Frequently Asked Questions",
+    "type": "page",
+    "headings": [
+      "Frequently Asked Questions"
+    ],
+    "images": 1,
+    "galleryImages": 0,
+    "accordions": 10,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/faqs/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/for-parents/",
+    "title": "For Parents",
+    "type": "page",
+    "headings": [
+      "Information for Parents",
+      "Toddlers Daily Schedule",
+      "Preschooler’s Daily Schedule"
+    ],
+    "images": 0,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 2,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/for-parents/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/gallery/",
+    "title": "Gallery",
+    "type": "page",
+    "headings": [],
+    "images": 60,
+    "galleryImages": 60,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/gallery/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/infants-and-toddlers-program/",
+    "title": "Infants and Toddlers Program",
+    "type": "page",
+    "headings": [
+      "Infants and Toddlers Program",
+      "Infants and Toddlers Program"
+    ],
+    "images": 0,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 1,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/infants-and-toddlers-program/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/info-referral/",
+    "title": "Info & Referral",
+    "type": "page",
+    "headings": [
+      "Info & Referral"
+    ],
+    "images": 1,
+    "galleryImages": 0,
+    "accordions": 12,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/info-referral/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/newcomers/",
+    "title": "Newcomers",
+    "type": "page",
+    "headings": [
+      "Newcomers"
+    ],
+    "images": 1,
+    "galleryImages": 0,
+    "accordions": 5,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/newcomers/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/our-facility/",
+    "title": "Our Facility",
+    "type": "page",
+    "headings": [
+      "Our Facility"
+    ],
+    "images": 7,
+    "galleryImages": 7,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/our-facility/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/parenting-relationships/",
+    "title": "Parenting & Relationships",
+    "type": "page",
+    "headings": [
+      "Parenting & Relationships"
+    ],
+    "images": 1,
+    "galleryImages": 0,
+    "accordions": 6,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/parenting-relationships/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/pre-school-program/",
+    "title": "Pre-School Program",
+    "type": "page",
+    "headings": [
+      "Pre-School Program",
+      "Infants and Toddlers Program",
+      "Temperature for to go outside"
+    ],
+    "images": 0,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 1,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/pre-school-program/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/pregnancy-care/",
+    "title": "Pregnancy & Care",
+    "type": "page",
+    "headings": [
+      "Pregnancy & Care"
+    ],
+    "images": 1,
+    "galleryImages": 0,
+    "accordions": 6,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/pregnancy-care/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/programs/",
+    "title": "Programs",
+    "type": "page",
+    "headings": [],
+    "images": 60,
+    "galleryImages": 60,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/programs/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/resources/",
+    "title": "Resources",
+    "type": "page",
+    "headings": [
+      "Resources",
+      "Family Support",
+      "Info & Referral",
+      "Newcomers",
+      "Parenting & Relationships",
+      "Pregnancy & Care"
+    ],
+    "images": 5,
+    "galleryImages": 0,
+    "accordions": 52,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/resources/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/school-age-program/",
+    "title": "School Age Program",
+    "type": "page",
+    "headings": [
+      "School Age Program"
+    ],
+    "images": 0,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/school-age-program/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  },
+  {
+    "route": "/testimonials/",
+    "title": "Testimonials",
+    "type": "page",
+    "headings": [
+      "What Parents Say"
+    ],
+    "images": 0,
+    "galleryImages": 0,
+    "accordions": 0,
+    "tables": 0,
+    "sourceCanonical": "https://redappledaycareedmonton.ca/testimonials/",
+    "sourceDescription": "",
+    "status": "Migrated; static build and local links verified",
+    "sourceDesktopCapture": true,
+    "sourceMobileCapture": true
+  }
+]

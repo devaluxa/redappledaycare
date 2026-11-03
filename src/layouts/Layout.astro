@@ -1,0 +1,51 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+import '@fontsource/fredoka/latin-400.css';
+import '@fontsource/fredoka/latin-500.css';
+import '@fontsource/fredoka/latin-600.css';
+import '@fontsource/fredoka/latin-700.css';
+import '@fontsource/jost/latin-400.css';
+import '@fontsource/jost/latin-500.css';
+import '@fontsource/jost/latin-600.css';
+import '@fontsource/jost/latin-700.css';
+import assets from '../data/assets.json';
+interface Props {title:string;description?:string;image?:string;}
+const {title,description='',image}=Astro.props;
+const production=import.meta.env.PUBLIC_DEPLOY_TARGET==='production';
+const canonical=new URL(Astro.url.pathname,Astro.site);
+const icon=assets.find(a=>a.source.endsWith('/logo-cm-300x68-removebg-preview.png'));
+const programBackground=`url(${assets.find(a=>a.source.endsWith('/bg-h-1-1.jpeg'))!.local})`;
+const structuredData={ '@context':'https://schema.org','@type':'ChildCare',name:'Red Apple Daycare',url:Astro.site?.href,telephone:'+1-780-443-2789',email:'redapple.edmonton@gmail.com',address:{'@type':'PostalAddress',streetAddress:'Suite 101-8944 182 St NW',addressLocality:'Edmonton',addressRegion:'AB',postalCode:'T5T 2E3',addressCountry:'CA'}};
+---
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>{title==='Red Apple Daycare'?title:`${title} – Red Apple Daycare`}</title>
+    {description&&<meta name="description" content={description}/>}
+    <meta name="robots" content={production?'index,follow':'noindex,nofollow'}/>
+    {production&&<link rel="canonical" href={canonical}/>}
+    <meta property="og:title" content={title}/><meta property="og:type" content="website"/>
+    {description&&<meta property="og:description" content={description}/>}
+    {image&&<meta property="og:image" content={new URL(image,Astro.site)}/>}
+    <meta name="theme-color" content="#ef1720"/>
+    {icon&&<><link rel="icon" href={icon.local}/><link rel="apple-touch-icon" href={icon.local}/></>}
+    {production&&<script type="application/ld+json" set:html={JSON.stringify(structuredData)}/>}
+    <style is:global define:vars={{programBackground}}>.section-192aa3e{background-image:var(--programBackground);background-size:cover;background-position:center}</style>
+  </head>
+  <body class:list={[Astro.url.pathname==='/'?'home':'inner-page',`page-${Astro.url.pathname.split('/').filter(Boolean).join('-')||'home'}`]}>
+    <a class="skip-link" href="#main">Skip to content</a><Header/><main id="main"><slot/></main><Footer/>
+    <dialog class="lightbox" aria-label="Photo viewer">
+      <button type="button" class="lightbox-close" aria-label="Close photo viewer">×</button>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-prev" aria-label="Previous photo">‹</button>
+        <figure><img alt=""/><figcaption aria-live="polite"></figcaption></figure>
+        <button type="button" class="lightbox-next" aria-label="Next photo">›</button>
+      </div>
+    </dialog>
+    <script>import '../scripts/site';</script>
+  </body>
+</html>

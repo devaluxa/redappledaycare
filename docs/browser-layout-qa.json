@@ -1,0 +1,947 @@
+[
+  {
+    "route": "/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/about/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/accreditaion-achievement/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/blog/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/contact/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/edmonton-child-care-subsidy/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/family-support/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/faqs/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/for-parents/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/gallery/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/infants-and-toddlers-program/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/info-referral/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/newcomers/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/our-facility/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/parenting-relationships/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/pre-school-program/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/pregnancy-care/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/programs/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/resources/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/school-age-program/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/testimonials/",
+    "breakpoint": 1440,
+    "brokenImages": [],
+    "client": 1425,
+    "h1": 1,
+    "scroll": 1425,
+    "width": 1440
+  },
+  {
+    "route": "/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/about/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/accreditaion-achievement/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/blog/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/contact/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/edmonton-child-care-subsidy/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/family-support/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/faqs/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/for-parents/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/gallery/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/infants-and-toddlers-program/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/info-referral/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/newcomers/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/our-facility/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/parenting-relationships/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/pre-school-program/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/pregnancy-care/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/programs/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/resources/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/school-age-program/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/testimonials/",
+    "breakpoint": 390,
+    "brokenImages": [],
+    "client": 375,
+    "h1": 1,
+    "scroll": 375,
+    "width": 390
+  },
+  {
+    "route": "/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/about/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/accreditaion-achievement/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/blog/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/contact/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/edmonton-child-care-subsidy/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/family-support/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/faqs/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/for-parents/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/gallery/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/infants-and-toddlers-program/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/info-referral/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/newcomers/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/our-facility/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/parenting-relationships/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/pre-school-program/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/pregnancy-care/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/programs/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/resources/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/school-age-program/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/testimonials/",
+    "breakpoint": 768,
+    "brokenImages": [],
+    "client": 753,
+    "h1": 1,
+    "scroll": 753,
+    "width": 768
+  },
+  {
+    "route": "/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/about/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/accreditaion-achievement/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/blog/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/contact/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/edmonton-child-care-subsidy/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/family-support/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/faqs/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/for-parents/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/gallery/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/infants-and-toddlers-program/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/info-referral/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/newcomers/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/our-facility/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/parenting-relationships/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/pre-school-program/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/pregnancy-care/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/programs/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/resources/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/school-age-program/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/testimonials/",
+    "breakpoint": 1024,
+    "brokenImages": [],
+    "client": 1009,
+    "h1": 1,
+    "scroll": 1009,
+    "width": 1024
+  },
+  {
+    "route": "/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/about/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/accreditaion-achievement/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/blog/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/contact/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/edmonton-child-care-subsidy/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/family-support/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/faqs/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/for-parents/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/gallery/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/infants-and-toddlers-program/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/info-referral/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/newcomers/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/our-facility/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/parenting-relationships/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/pre-school-program/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/pregnancy-care/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/programs/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/resources/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/school-age-program/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  },
+  {
+    "route": "/testimonials/",
+    "breakpoint": 320,
+    "brokenImages": [],
+    "client": 305,
+    "h1": 1,
+    "scroll": 305,
+    "width": 320
+  }
+]
