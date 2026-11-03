@@ -1,7 +1,9 @@
 {
+  "mode": "production",
+  "siteUrl": "https://redappledaycareedmonton.ca/",
   "routes": 21,
   "imageCount": 260,
   "linkCount": 778,
   "errors": [],
-  "checkedAt": "2026-11-03T07:42:05.953Z"
+  "checkedAt": "2026-11-03T17:28:08.829Z"
 }

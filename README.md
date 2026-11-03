@@ -21,7 +21,7 @@ npm run build
 npm run preview
 ```
 
-`build` runs Astro/TypeScript checks, the content-preservation tests, the static build, and the local link/asset/anchor verifier. It requires no WordPress, PHP, database, CMS, or persistent production application server. `dist/` can be served by a static web host in a future approved phase.
+`build` runs Astro/TypeScript checks, the content-preservation tests, the static build, and the local link/asset/anchor verifier. It requires no WordPress, PHP, database, CMS, or persistent production application server. `dist/` is the complete static website.
 
 ## Content and implementation
 
@@ -52,11 +52,11 @@ The public source links to `https://web.timesavr.net/registration.php?cid=2974`.
 
 Program “Book a Tour” buttons in the source pointed to `#`. They now say **Contact us to request a tour** and lead to `/contact/#contact`. This requests contact; it does not book or confirm a tour.
 
-## Review and future deployment
+## Review and production builds
 
-Review builds are `noindex,nofollow`, robots-disallowed, and contain no production analytics. There is no hosting configuration, workflow, GitHub Actions usage, public preview, DNS change, or deployment. The supplied remote is `https://github.com/devaluxa/redappledaycare.git`; the local branch is `review`.
+Review builds are `noindex,nofollow`, robots-disallowed, and contain no production analytics. The supplied remote is `https://github.com/devaluxa/redappledaycare.git`; the branch is `review`. No GitHub Actions workflow or build minutes are used.
 
-`SITE_URL` defaults to the verified `.ca` domain. Future production behavior is explicitly gated by `PUBLIC_DEPLOY_TARGET=production`, enabling canonical URLs, sitemap advertising, and verified-facts-only ChildCare JSON-LD. Resolve the documented content discrepancies before enabling production. No ratings, current licensing status, fees, or opening hours were invented for structured data.
+`SITE_URL` defaults to the verified `.ca` domain. Production behavior is explicitly gated by `PUBLIC_DEPLOY_TARGET=production`, enabling canonical URLs, sitemap advertising, and verified-facts-only ChildCare JSON-LD. The 404 stays noindex and editorial review notes are omitted. No ratings, current licensing status, fees, or opening hours were invented for structured data. The owner authorized publishing November 3, 2026 and selected the server at `148.116.84.122:8443`. See `docs/production-deployment.md` for the build command, access status, planned cutover, and rollback.
 
 See `docs/content-discrepancies.md` before launch. The source still conflicts on operating hours, preschool ratios, holiday closures, and schedule headings. The handbook filename says March 2025 while its text says March 2024. Some old external resource URLs return 404. Policies and dates have not been rewritten.
 
