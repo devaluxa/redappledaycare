@@ -21,6 +21,7 @@ for(const page of pages){const file=path.join('dist',page.route,'index.html');co
   if($('link[rel="canonical"]').attr('href')!==new URL(page.route,siteUrl).href)errors.push(page.route+' incorrect production canonical');
   if(!$('script[type="application/ld+json"]').length)errors.push(page.route+' missing production business data');
   if($('.review-note').length)errors.push(page.route+' editorial review note in production');
+  if($('.newsletter').length||/local preview/i.test($.text()))errors.push(page.route+' unconfigured preview feature in production');
  }else if(!robots?.includes('noindex'))errors.push(page.route+' review indexing enabled');
 }
 const robots=await fs.readFile('dist/robots.txt','utf8');

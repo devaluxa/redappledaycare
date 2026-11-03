@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-11-03T17:54:32.948Z",
+  "origin": "https://redappledaycareedmonton.ca",
+  "pageCount": 21,
+  "assetCount": 116,
+  "documentChecks": [
+    {
+      "path": "/wp-content/uploads/2025/03/Daycare-Policy-March-2025.pdf",
+      "status": 200,
+      "bytes": 406494,
+      "matches": true
+    },
+    {
+      "path": "/wp-content/uploads/2024/10/FIELD-TRIP-CONSENT-FORM-2024-1-4.pdf.pdf",
+      "status": 200,
+      "bytes": 142069,
+      "matches": true
+    }
+  ],
+  "wwwCheck": {
+    "status": 301,
+    "location": "https://redappledaycareedmonton.ca/contact/?source=check"
+  },
+  "missingCheck": {
+    "status": 404,
+    "custom": true,
+    "noindex": true
+  },
+  "cors": {
+    "status": 204,
+    "origin": "*",
+    "methods": "GET, POST, OPTIONS",
+    "headers": "Content-Type, Idempotency-Key"
+  },
+  "realEnquirySent": false,
+  "failures": []
+}

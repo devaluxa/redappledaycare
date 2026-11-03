@@ -1,11 +1,19 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import pages from '../data/pages.json';
+import {load} from 'cheerio';
 export function getStaticPaths(){return pages.map(page=>({params:{slug:page.route==='/'?undefined:page.route.slice(1,-1)},props:{page}}));}
 const {page}=Astro.props;
 const hasHeading=/<h[12][ >]/.test(page.body);
 let body=page.body;
-if(import.meta.env.PUBLIC_DEPLOY_TARGET==='production')body=body.replace(/<p class="review-note">[\s\S]*?<\/p>/g,'');
+if(import.meta.env.PUBLIC_DEPLOY_TARGET==='production'){
+  body=body.replace(/<p class="review-note">[\s\S]*?<\/p>/g,'');
+  if(page.route==='/'){
+    const $=load(body,null,false);
+    $('.newsletter').closest('section').remove();
+    body=$.html();
+  }
+}
 if(page.route!=='/'&&page.type!=='post'&&hasHeading)body=body.replace(/<h2([ >][\s\S]*?)<\/h2>/,'<h1$1</h1>');
 ---
 <Layout title={page.title} description={page.description}>

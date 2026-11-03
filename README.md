@@ -1,6 +1,6 @@
 # Red Apple Daycare
 
-Complete static Astro migration of the public `.ca` WordPress website, for localhost review. The original logo, Fredoka/Jost typography, photographs, red/yellow identity, public content, schedules, testimonials, articles, and footer attribution are retained. The owner requested removal of search, the dummy teacher directory/profiles, and obvious template/demo material.
+Complete static Astro migration, live at https://redappledaycareedmonton.ca/ on the owner's CloudPanel server since November 3, 2026. The original logo, Fredoka/Jost typography, photographs, red/yellow identity, public content, schedules, testimonials, articles, and footer attribution are retained. The owner requested removal of search, the dummy teacher directory/profiles, and obvious template/demo material.
 
 ## Run locally
 
@@ -44,7 +44,7 @@ The Name, Email, Subject, and Message fields are required. Both the homepage and
 
 The form validates input, disables duplicate clicks while pending, reuses an idempotency key for unchanged retries, preserves entries on errors, respects the server’s Retry-After hint, and clears inputs only after an accepted response. Success says **“Thank you. Your enquiry has been submitted.”** It does not claim email delivery, admission, or a confirmed booking. It sends no cookies or credentials and does not persist messages or place them in URLs. Without JavaScript the submit button remains disabled and `method="dialog"` prevents a fallback GET; the public phone/email alternatives remain available.
 
-Submissions are now live when a visitor presses Send, including on localhost. Automated and browser tests used local mock responses; no real enquiry or notification email was sent by the agent. Delivery was not tested. Recipient routing stays in OnBooking and was inspected read-only without changes. See `docs/onbooking-integration.md`. Newsletter submission remains unavailable; the contact endpoint was not reused for newsletter or registration.
+Submissions are live when a visitor presses Send, including on localhost. Automated and browser tests used local mock responses; no real enquiry or notification email was sent by the agent. Delivery was not tested. Recipient routing stays in OnBooking and was inspected read-only without changes. See `docs/onbooking-integration.md`. The unconfigured newsletter section is omitted in production; the contact endpoint was not reused for newsletter or registration.
 
 ## Registration and tours
 
@@ -56,8 +56,8 @@ Program “Book a Tour” buttons in the source pointed to `#`. They now say **C
 
 Review builds are `noindex,nofollow`, robots-disallowed, and contain no production analytics. The supplied remote is `https://github.com/devaluxa/redappledaycare.git`; the branch is `review`. No GitHub Actions workflow or build minutes are used.
 
-`SITE_URL` defaults to the verified `.ca` domain. Production behavior is explicitly gated by `PUBLIC_DEPLOY_TARGET=production`, enabling canonical URLs, sitemap advertising, and verified-facts-only ChildCare JSON-LD. The 404 stays noindex and editorial review notes are omitted. No ratings, current licensing status, fees, or opening hours were invented for structured data. The owner authorized publishing November 3, 2026 and selected the server at `148.116.84.122:8443`. See `docs/production-deployment.md` for the build command, access status, planned cutover, and rollback.
+`SITE_URL` defaults to the verified `.ca` domain. Production behavior is explicitly gated by `PUBLIC_DEPLOY_TARGET=production`, enabling canonical URLs, sitemap advertising, and verified-facts-only ChildCare JSON-LD. The 404 stays noindex and editorial review notes are omitted. No ratings, current licensing status, fees, or opening hours were invented for structured data. The owner authorized publishing November 3, 2026 and selected the CloudPanel server at `148.116.84.122:8443`. See `docs/production-deployment.md` for the build command, deployment details, HTTPS status, and rollback.
 
 See `docs/content-discrepancies.md` before launch. The source still conflicts on operating hours, preschool ratios, holiday closures, and schedule headings. The handbook filename says March 2025 while its text says March 2024. Some old external resource URLs return 404. Policies and dates have not been rewritten.
 
-The live WordPress site, hosting, DNS, public registration service, and private administration/records were unchanged. Only public HTML/REST data and public assets were read; no authenticated admin session or private media export was used.
+The initial migration read public WordPress content and assets without using a private media export. The authorized launch changed the web DNS destination and activated a separate static release on CloudPanel. Existing WordPress files and the registration service were not changed or deleted. Private daycare records were not accessed.
