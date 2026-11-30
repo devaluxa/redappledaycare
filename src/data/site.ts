@@ -9,7 +9,7 @@ export const site = {
   formMode: 'live',
   policy: '/wp-content/uploads/2025/03/Daycare-Policy-March-2025.pdf',
   consent: '/wp-content/uploads/2024/10/FIELD-TRIP-CONSENT-FORM-2024-1-4.pdf.pdf',
-  attribution: 'https://theorderguys.com/edmonton-website-design/',
+  attribution: 'https://theorderguys.com/website-design-edmonton/?utm_source=redappledaycareedmonton.ca&utm_medium=referral&utm_campaign=client_sites&utm_content=footer_credit',
 };
 export const navigation = [
   { label:'Home', href:'/' },
